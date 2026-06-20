@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bladii Box - Oficjalny Sklep</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+    overflow-x:hidden;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),
+    url('https://wallpapercave.com/wp/wp2757874.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+.logo{
+    font-size:80px;
+    font-weight:800;
+    color:#00ff88;
+    text-shadow:0 0 25px #00ff88;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #00ff88;
+    }
+    to{
+        text-shadow:0 0 40px #00ff88;
+    }
+}
+
+.subtitle{
+    margin-top:20px;
+    font-size:22px;
+    color:#d1d5db;
+}
+
+.server-ip{
+    margin-top:15px;
+    font-size:18px;
+    color:#00ff88;
+}
+
+.shop{
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:48px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:35px;
+}
+
+.card{
+    width:330px;
+    background:#161b22;
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.vip{
+    border-top:5px solid #00ff88;
+}
+
+.svip{
+    border-top:5px solid #00aaff;
+}
+
+.gvip{
+    border-top:5px solid gold;
+}
+
+.rank{
+    font-size:40px;
+    font-weight:700;
+}
+
+.price{
+    font-size:55px;
+    font-weight:800;
+    margin:20px 0;
+}
+
+.features{
+    list-style:none;
+    text-align:left;
+    margin:20px 0;
+}
+
+.features li{
+    margin:12px 0;
+}
+
+.buy{
+    display:block;
+    text-decoration:none;
+    background:#00ff88;
+    color:black;
+    font-weight:700;
+    padding:15px;
+    border-radius:12px;
+    margin-top:20px;
+    transition:.3s;
+}
+
+.buy:hover{
+    transform:scale(1.05);
+}
+
+.nick-box{
+    margin-top:15px;
+}
+
+.nick-box input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#0d1117;
+    color:white;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:60px 20px;
+    background:#161b22;
+}
+
+.stat{
+    text-align:center;
+}
+
+.stat h3{
+    font-size:40px;
+    color:#00ff88;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#0d1117;
+    color:#9ca3af;
+}
+
+.discord-btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#5865F2;
+    color:white;
+    text-decoration:none;
+    padding:14px 25px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <h1 class="logo">BLADII BOX</h1>
+
+    <p class="subtitle">
+        Oficjalny sklep serwera Minecraft
+    </p>
+
+    <p class="server-ip">
+        IP: play.bladiibox.pl
+    </p>
+
+</section>
+
+<section class="shop">
+
+<h2 class="section-title">Rangi Premium</h2>
+
+<div class="cards">
+
+<div class="card vip">
+
+<h3 class="rank">VIP</h3>
+
+<div class="price">10 zł</div>
+
+<div class="nick-box">
+<input type="text" placeholder="Twój nick Minecraft">
+</div>
+
+<ul class="features">
+<li>✔ Prefix VIP</li>
+<li>✔ Dodatkowe komendy</li>
+<li>✔ Zestaw startowy VIP</li>
+<li>✔ Wsparcie serwera</li>
+</ul>
+
+<a href="#" class="buy">Kup VIP</a>
+
+</div>
+
+<div class="card svip">
+
+<h3 class="rank">SVIP</h3>
+
+<div class="price">20 zł</div>
+
+<div class="nick-box">
+<input type="text" placeholder="Twój nick Minecraft">
+</div>
+
+<ul class="features">
+<li>✔ Wszystko z VIP</li>
+<li>✔ Lepsze nagrody</li>
+<li>✔ Więcej komend</li>
+<li>✔ Większe limity</li>
+</ul>
+
+<a href="#" class="buy">Kup SVIP</a>
+
+</div>
+
+<div class="card gvip">
+
+<h3 class="rank">GVIP</h3>
+
+<div class="price">50 zł</div>
+
+<div class="nick-box">
+<input type="text" placeholder="Twój nick Minecraft">
+</div>
+
+<ul class="features">
+<li>✔ Wszystko z SVIP</li>
+<li>✔ Najwyższa ranga</li>
+<li>✔ Priorytet wejścia</li>
+<li>✔ Ekskluzywne bonusy</li>
+</ul>
+
+<a href="#" class="buy">Kup GVIP</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h3 id="players">0</h3>
+<p>Graczy Online</p>
+</div>
+
+<div class="stat">
+<h3>24/7</h3>
+<p>Dostępność</p>
+</div>
+
+<div class="stat">
+<h3>99%</h3>
+<p>Zadowolonych graczy</p>
+</div>
+
+</section>
+
+<footer>
+
+<h2>Dołącz do społeczności Bladii Box</h2>
+
+<a href="#" class="discord-btn">
+Discord Serwera
+</a>
+
+<br><br>
+
+<p>© 2026 Bladii Box. Wszelkie prawa zastrzeżone.</p>
+
+</footer>
+
+<script>
+
+let count = 0;
+
+setInterval(() => {
+
+if(count < 150){
+count++;
+document.getElementById("players").innerText = count;
+}
+
+},20);
+
+</script>
+
+</body>
+</html>
